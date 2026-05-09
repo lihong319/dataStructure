@@ -1,0 +1,5 @@
+LearnerID,AvgScore,FailedAttempts,RiskScore,Recommendation
+L002,50,1,60,Repeat recent topics with easier activities.
+L003,55,1,55,Repeat recent topics with easier activities.
+L004,65,0,35,Good progress - try harder challenges!
+L001,93,0,7,Good progress - try harder challenges!
